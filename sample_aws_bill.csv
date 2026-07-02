@@ -1,0 +1,11 @@
+Date,Service,Resource,Region,Cost,Currency
+2026-06-01,AmazonEC2,i-0abcd1234efgh5678,us-east-1,145.20,USD
+2026-06-01,AmazonEC2,i-0wxyz9876vuts5432,us-west-2,320.50,USD
+2026-06-02,AmazonRDS,db-mysql-production,us-east-1,450.00,USD
+2026-06-03,AmazonS3,my-app-backups-bucket,us-east-1,85.10,USD
+2026-06-03,AmazonS3,my-app-static-assets,us-east-1,12.40,USD
+2026-06-04,AWSLambda,image-processor-func,us-east-1,5.20,USD
+2026-06-05,AmazonEC2,i-01234abcd5678efgh (idle),us-east-1,75.00,USD
+2026-06-06,AmazonRDS,db-postgresql-dev,us-west-2,210.00,USD
+2026-06-07,AmazonCloudFront,dist-1a2b3c,global,45.80,USD
+2026-06-08,AmazonDynamoDB,user-sessions-table,us-east-1,120.00,USD
