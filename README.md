@@ -166,17 +166,3 @@ Notes & limitations:
 ├─ docker-compose.yml
 └─ sample_aws_bill.csv
 ```
-
-## License & Contact
-This repository does not include a license file. Add a LICENSE if you plan to open-source it.
-
-Author: mananagarwal417
-
----
-
-If you'd like, I can commit this README.md to the repository root now. I can also:
-- Add a LICENSE file (MIT/Apache/BSD) for you
-- Improve the architecture diagram (SVG/mermaid) and include it in the README
-- Add a sample .env.example file and instructions for secure key handling
-
-Tell me which you'd like next and I will apply it.
